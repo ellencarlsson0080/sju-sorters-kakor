@@ -1,0 +1,141 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/*html taggen tar hand om allt som faller inom html taggen i HTML-filen*/
+/*scroll-behaviour avgör hur man tar sig runt på sidan, mer specifikt med nav funktionen*/
+
+body {
+     font-family: serif; 
+    background-color: #f5eee8;
+    line-height: 1.7;
+}
+
+/*Det som står under body gäller för allt som finns i body delen av html-filen, dvs, om man väljer typsnitt här, kommer all text ha det typsnittet*/
+/*font-family, är typsnittet man vill använda*/
+/*background-color är bakgrundsfärg på hemsidan, ska gärna väljas med hex code*/
+/*line-height är radavståndet*/
+
+h1 {
+
+    color: #291102;
+    text-align: center;
+    background-image: url("../bilder/kakdekal1.png");
+    background-repeat: no-repeat;
+    background-position: 40px;
+    background-size: 100px;
+
+}
+
+/*h1 - allt som faller samman med taggen h1 i HTML-filen*/
+/*color - färg på texten*/
+/*text-align - vart på sidan texten ska vara*/
+/*background-image - bakgrundsbild, kan vara en liten dekal, eller över hela hemsidan*/
+/*background-repeat - om bakgrundsbilden ska repeteras eller ej*/
+/*background-position - bestämmer var bakgrundsbilden placeras i elementet*/
+/*background-size - hur stor bilden är*/
+
+nav ul {
+      display: flex;
+      justify-content: center;
+      gap: 10px 30px;
+      list-style-type: none;
+      padding: 20px;
+      border-radius: 15px;
+      background-color: #e2cfc4;
+      
+      
+}
+
+/*nav ul - hur navigations listan ser ut*/
+/*list-style-type - hur man vill att listan ska räknas upp, här har jag valt none, då jag inte ville ha punkter i min meny*/
+/*padding - området mellan innehåll och margin*/
+/*border-radius - används för att runda av hörnen på bilder och rutor*/
+/*avståndet mellan element som bild och text*/
+/*Justify-content - kombineras med display flex, för att lägga innehållet vågrätt. Här har jag lagt det på sidans mitt*/
+/*display flex - skapar en flexbox. detta gör det möjligt att lägga text och bilder i höjd med varandra*/
+
+a{
+    color: #291102;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/*a - innefattar allt som har med länkar att göra*/
+/*color - färg på texten*/
+/*font-size - storleken på texten*/
+/*text-decoration - används för att bland annat lägga till lägga till/ta bort understrykning vid länkar*/
+
+a:hover{
+    color: #ad4b0e;
+}
+
+/*a:hover - när man håller musen över exempelvis en länk, händer något. I detta fall byter den färg*/
+
+h2 {
+    color: #291102;
+    font-size: 20px;
+    margin-left: 70px;
+}
+
+/*h2 - det som gäller för samtliga h2 underrubriker*/
+/*margin - skapar ett avstånd mellan element. innehåll - padding - margin. Som en barriär*/
+
+p {
+    color: #291102;
+    font-size: 18px;
+}
+
+/*p - gäller för alla paragrafer*/
+
+.svenskakakor {
+    display: flex;
+    align-items: start;
+    border-radius: 15px;
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #e2cfc4;
+    gap: 20px;
+}
+
+/*.svenskakakor - klass elementet styr över allt innehåll inom detta område i HTML-filen*/
+/*gap - bestämmer avståndet mellan element i flexbox/grid*/
+
+.svenskakakor img {
+    width: 200px;
+    border-radius: 15px;
+}
+
+/*img - redigerar bilderna*/
+/*width - bildens storlek*/
+
+.recept {
+    display: flex;
+    gap: 40px;
+    margin: 30px;
+}
+
+/*.recept - en klass till för själva receptet*/
+
+.recept img {
+    width: 300px;
+    border-radius: 15px;
+}
+
+
+.recept figure {
+    margin-left: 40px;
+
+}
+
+/*figure - används för att gruppa innehåll*/
+
+h2[id] {
+    border-bottom: 3px solid #e2cfc4;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+/*h2[id] - gäller bara för h2-rubriker som har ett id-attribut i HTML-koden*/
+/*border-bottom - lägger egentligen till en linje under rubriken (men jag har lag den över underrubrikerna)*/
+/*3px - är tjocklek på linjen*/
+/*solid - heldragen linje*/
